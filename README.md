@@ -17,37 +17,9 @@ Arquitetura baseada em camadas (model, repository, service, ui, interfaces)
 
 A estrutura principal do sistema é organizada em pacotes separados por responsabilidades:
 
-src/
- ├── interfaces/
- │     └── Autenticacao.java
- │
- ├── model/
- │     ├── Administrador.java
- │     ├── Aluno.java
- │     ├── Avaliacao.java
- │     ├── Curso.java
- │     ├── CursoEAD.java
- │     ├── CursoPresencial.java
- │     ├── Professor.java
- │     ├── Turma.java
- │     ├── Usuario.java
- │     └── Teste.java
- │
- ├── repository/
- │     ├── AlunoRepository.java
- │     ├── CursoRepository.java
- │     ├── ProfessorRepository.java
- │     └── TurmaRepository.java
- │
- ├── service/
- │     └── AcademicoService.java
- │
- └── ui/
-       └── MainUI.java
-
 ✔ interfaces/
 
-Contém contratos que definem comportamentos essenciais do sistema (ex.: autenticação).
+Contém contrato que define comportamento essencial do sistema (autenticação).
 
 ✔ model/
 
